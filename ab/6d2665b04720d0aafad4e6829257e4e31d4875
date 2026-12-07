@@ -1,0 +1,32 @@
+crates/shelbi-app/src/opencode_models.rs
+  h_4d9554034adb05 23,165-171,174,178-179,184-186,200-203,212-223,226-228,231-234,265-270,272,305-312,314-316,318-322,324-360,363-374,376,380-397,399-404,409,448-449,464,467-468,472,475-482,598-707
+crates/shelbi-app/src/settings/agent_editor.rs
+  h_4d9554034adb05 913
+crates/shelbi-orchestrator/src/opencode_plugin.js
+  h_4d9554034adb05 84,265-297,300,467-468,503,616-667,669-679,930-933
+crates/shelbi-orchestrator/tests/opencode-plugin/plugin.test.mjs
+  h_4d9554034adb05 49,129-139,516-583
+crates/shelbi-tui/src/shell/settings/agent_editor.rs
+  h_4d9554034adb05 1807-1811
+desktop/src/app_settings_tests.rs
+  h_4d9554034adb05 4279-4280,4282-4286,4292-4295,4301-4358
+desktop/src/views/add_project.rs
+  h_4d9554034adb05 476-478,486-488,809,814-820,832-836,2278-2286
+desktop/src/views/agent_editor.rs
+  h_4d9554034adb05 175-177,193-197,388,419,422-434,456-458,493,495,561-565,667,695,805-812,989-999,1265,1808
+desktop/src/views/harness_picker.rs
+  h_4d9554034adb05 47-53,63-68,279-286,305,314
+desktop/src/views/onboarding.rs
+  h_4d9554034adb05 167,182-186,200-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ab6d2665b04720d0aafad4e6829257e4e31d4875",
+  "prompts": {},
+  "humans": {
+    "h_4d9554034adb05": {
+      "author": "Ben Wyrosdick <ben.wyrosdick@gmail.com>"
+    }
+  }
+}
