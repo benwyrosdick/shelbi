@@ -1,0 +1,74 @@
+crates/shelbi-agent/src/lib.rs
+  h_4d9554034adb05 565-567,569,572-595,706-720,729-731,743-747,777-781,826,828,833-907,914-920,926-935,947-954,977-1021,1023,1048-1051,1056,1059-1067,1136-1138,1147-1169,2510-2585
+crates/shelbi-app/src/harness_picker.rs
+  h_4d9554034adb05 33-36,59-61,63-64,66,197-205
+crates/shelbi-app/src/lib.rs
+  h_4d9554034adb05 117
+crates/shelbi-app/src/onboarding.rs
+  h_4d9554034adb05 114-122
+crates/shelbi-app/src/onboarding/tests.rs
+  h_4d9554034adb05 98-101
+crates/shelbi-app/src/overlay/add_project.rs
+  h_4d9554034adb05 1078-1086
+crates/shelbi-app/src/prereqs.rs
+  h_4d9554034adb05 172-179,208-209,294-296,309-311,324-326,771-776
+crates/shelbi-app/src/runner_models.rs
+  h_4d9554034adb05 1-469
+crates/shelbi-app/src/settings/agent_editor.rs
+  h_4d9554034adb05 533-536,539-540,880-883,885-892,894-896
+crates/shelbi-app/src/settings/agents.rs
+  h_4d9554034adb05 72-74
+crates/shelbi-cli/src/commands/workspace.rs
+  h_4d9554034adb05 340-343
+crates/shelbi-cli/src/wizard.rs
+  h_4d9554034adb05 467-471
+crates/shelbi-core/src/agent_manifest.rs
+  h_4d9554034adb05 250-255,281-285,456-475
+crates/shelbi-core/src/lib.rs
+  h_4d9554034adb05 11,27,68-71
+crates/shelbi-core/src/model.rs
+  h_4d9554034adb05 383-390,396-398,402-405,1989-1991,2008-2010,2031-2033,2038-2053,2059-2062,2095-2101
+crates/shelbi-core/src/runner_models.rs
+  h_4d9554034adb05 1-319
+crates/shelbi-orchestrator/src/lib.rs
+  h_4d9554034adb05 719-723,739-746,1274,1276-1281,1324,1336,1693-1738
+crates/shelbi-orchestrator/src/machines_model.rs
+  h_4d9554034adb05 162-164
+crates/shelbi-orchestrator/src/project_create/detect.rs
+  h_4d9554034adb05 249-256,281,306-308
+crates/shelbi-orchestrator/src/project_create/mod.rs
+  h_4d9554034adb05 479-484,692,696-698,717
+crates/shelbi-orchestrator/src/submit.rs
+  h_4d9554034adb05 72-75
+crates/shelbi-orchestrator/src/wake.rs
+  h_4d9554034adb05 332-334
+crates/shelbi-orchestrator/src/workspace.rs
+  h_4d9554034adb05 25,2655-2659,2662-2680,3338-3340,4178-4180
+crates/shelbi-state/src/agents_config.rs
+  h_4d9554034adb05 308-323
+crates/shelbi-state/src/agents_config/tests.rs
+  h_4d9554034adb05 860-868,872-878
+crates/shelbi-state/src/orchestrator_setup.rs
+  h_4d9554034adb05 67-69,184-185,374-384
+crates/shelbi-tui/src/shell/onboarding/tests.rs
+  h_4d9554034adb05 204-209
+desktop/src/views/add_project.rs
+  h_4d9554034adb05 95,317,410,850-851
+desktop/src/views/agent_editor.rs
+  h_4d9554034adb05 61,248,345,1149-1150
+desktop/src/views/harness_picker.rs
+  h_4d9554034adb05 65-81,84,87,91-93
+desktop/src/views/onboarding.rs
+  h_4d9554034adb05 41,81,112,256-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "864b492c08782415cdf5cd26df13fe174944cabd",
+  "prompts": {},
+  "humans": {
+    "h_4d9554034adb05": {
+      "author": "Ben Wyrosdick <ben.wyrosdick@gmail.com>"
+    }
+  }
+}
